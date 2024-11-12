@@ -1,6 +1,6 @@
 # Welcome to the Algorithm-CodingTest wiki!
 
-![구조](https://github.com/user-attachments/assets/b5976314-a486-4099-b9d2-b00962ab5645)
+![image](https://github.com/user-attachments/assets/bf070f00-ee6b-4c5b-a5b5-a19eea34fb6f)
 
 ## 이용방법
 
